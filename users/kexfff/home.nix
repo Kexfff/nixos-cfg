@@ -37,6 +37,8 @@ in
     tealdeer # `tldr <cmd>`
     glow # markdown in the terminal
     #yazi # terminal file manager
+
+    chromium
   ];
 
   # Dotfile you don't want to translate to Nix (yet):

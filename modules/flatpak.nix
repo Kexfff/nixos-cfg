@@ -6,7 +6,7 @@
   services.flatpak = {
     enable = true;
     # Application IDs to keep installed, e.g. "com.github.tchx84.Flatseal"
-    packages = [ ];
+    packages = [ "org.remmina.Remmina" ];
     update.auto = {
       enable = true;
       onCalendar = "weekly";
