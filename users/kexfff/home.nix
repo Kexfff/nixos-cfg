@@ -33,6 +33,7 @@ in
     #agents.claude-desktop # Cowork needs qemu on the host (libvirt.nix / laptop host)
     agents.chatgpt
     agents.opencode2-desktop
+    agents.antigravity-hub
 
     tealdeer # `tldr <cmd>`
     glow # markdown in the terminal

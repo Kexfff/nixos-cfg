@@ -23,7 +23,6 @@
   ];
 
   # sched_ext scheduler for interactive workloads, gentle on battery
-  services.scx.scheduler = "scx_bpfland";
 
   # This vendor WMI driver's suspend callback returns -EINVAL, which aborts
   # suspend and leaves the screen on. Blacklisted until the kernel driver is fixed.
